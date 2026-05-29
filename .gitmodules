@@ -1,0 +1,6 @@
+[submodule "omnisync_wms"]
+	path = omnisync_wms
+	url = https://github.com/novianr90/omnisync_wms
+[submodule "omnisync_wms_mobile"]
+	path = omnisync_wms_mobile
+	url = https://github.com/novianr90/omnisync_wms_mobile
